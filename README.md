@@ -49,5 +49,3 @@ npm run test:gemini-live
 
 Set `GEMINI_API_KEY` in `server/.env` or the project-root `.env` before running the live test. The API key must remain server-side.
 =======
-
->>>>>>> 05e433ea5ed57c861b0e3374d06500209e523e1b
