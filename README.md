@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BODYVERSE AI — Your Intelligent Human Digital Twin
 
 BODYVERSE AI is a full-stack lifestyle-to-biology Digital Twin web application that connects everyday habits (nutrition, hydration, sleep, physical activity, sedentary time, and self-reported stress) to six interconnected physiological systems through a 6-agent AI orchestration pipeline and an interactive 3D human anatomy interface.
@@ -47,3 +48,6 @@ npm run test:gemini-live
 ```
 
 Set `GEMINI_API_KEY` in `server/.env` or the project-root `.env` before running the live test. The API key must remain server-side.
+=======
+# ECOVIA
+>>>>>>> 05e433ea5ed57c861b0e3374d06500209e523e1b
